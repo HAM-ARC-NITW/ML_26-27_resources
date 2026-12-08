@@ -49,3 +49,16 @@ Guide on submitting a PR: [click here](./contribution.md)
   * [Positional Encoding](./4_seqmodels_attention/07_positional_encoding.md/)
   * [Resources](./4_seqmodels_attention/08_papers_and_resources.md/)
 </details>
+
+<details>
+  <summary>8. Inference Engineering</summary>
+
+  * [Introduction](./8_inferenceEngineering/8.0_hi_start_here.md)
+  * [Layers of inference](./8_inferenceEngineering/8.1_layers_of_inference.md)
+  * [Performance Metrics](./8_inferenceEngineering/8.2_performance_metrics.md)
+  * [Bottlenecks](./8_inferenceEngineering/8.3_bottlenecks.md)
+  * [Runtime Techniques](./8_inferenceEngineering/8.4_runtime_techniques.md)
+  * [The Software Stack](./8_inferenceEngineering/8.5_the_software_stack.md)
+  * [Endpoint via FastAPI](./8_inferenceEngineering/8.6_hosting_via_FastAPI.md)
+  * [Discussion on Production Systems](./8_inferenceEngineering/8.7_scaleup_and_productionSystems.md)
+</details>
