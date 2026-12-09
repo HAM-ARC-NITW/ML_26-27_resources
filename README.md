@@ -49,7 +49,13 @@ Guide on submitting a PR: [click here](./contribution.md)
   * [Positional Encoding](./4_seqmodels_attention/07_positional_encoding.md/)
   * [Resources](./4_seqmodels_attention/08_papers_and_resources.md/)
 </details>
+<details>
+  <summary>7. Computer Vision</summary>
 
+  * [Part 1 - Image Processing](./7_computer_vision/part1-image-processing/)
+  * [Part 2 - Deep Learning](./7_computer_vision/part2-deep-learning/)
+  * [Part 3 - Vision Transformers](./7_computer_vision/part3-vision-transformer/)
+</details>
 <details>
   <summary>8. Inference Engineering</summary>
 
