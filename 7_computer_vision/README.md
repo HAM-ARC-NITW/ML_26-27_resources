@@ -1,19 +1,6 @@
 # Computer Vision
 
 Computer vision is a field of artificial intelligence that trains machines to see, interpret, and make decisions from digital images and video. Instead of just capturing pixels, models spot patterns, identify objects, and extract meaning from visual data.
-
-## Repository structure
-
-```text
-computer_vision/
-├── README.md
-├── requirements.txt
-├── part-1-image-processing-opencv/
-│   └── 01_image_processing_with_opencv.ipynb
-├── part-2-deep-learning-pytorch/
-│   └── 02_cnn_and_classification_with_pytorch.ipynb
-└── part-3-vision-transformers/
-    └── 03_vision_transformer_with_pytorch.ipynb
 ```
 
 ## Part 1 — Image Representation, Processing & Feature Extraction
