@@ -21,7 +21,7 @@ In Part 1 you designed filters by hand (blur, Sobel, Canny). Here, the network *
 10. [Regularization, augmentation and debugging](#10-regularization-augmentation-and-debugging)
 11. [Evaluation metrics](#11-evaluation-metrics)
 12. [Common pitfalls](#12-common-pitfalls)
-13. [Exercises and further reading](#13-exercises-and-further-reading)
+13. [Further reading](#13-further-reading)
 
 ---
 
@@ -565,16 +565,7 @@ For imbalanced data, accuracy alone is misleading (95% "no disease" images means
 
 ---
 
-## 13. Exercises and Further Reading
-
-**Exercises**
-1. Train an MLP and a CNN on Fashion-MNIST; compare accuracy and parameter counts.
-2. Visualize the first-layer filters and feature maps of your trained CNN.
-3. Implement a `BasicBlock` and build a small ResNet; compare with the same network without skip connections.
-4. Fine-tune ResNet-18 on a small custom dataset (e.g., 3 classes of your own photos) using both feature extraction and full fine-tuning.
-5. Run a pretrained Faster R-CNN on your own images; tune the confidence and NMS thresholds.
-6. Write your own IoU and NMS functions and verify against `torchvision.ops`.
-7. Train a tiny U-Net on a binary segmentation dataset and report Dice score.
+## 13. Further Reading
 
 **Further reading**
 - PyTorch tutorials (pytorch.org/tutorials)
